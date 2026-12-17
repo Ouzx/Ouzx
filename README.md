@@ -1,9 +1,4 @@
-<a href="https://ouzx.me">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.webp">
-    <img alt="Oğuzhan Kandakoğlu, software engineer. OUZX.me: I build software, for work and for fun." src="banner-light.webp">
-  </picture>
-</a>
+<a href="https://ouzx.me"><img alt="Oğuzhan Kandakoğlu, software engineer. OUZX.me: I build software, for work and for fun." src="banner-light.webp"></a>
 
 ```
 OUZX · ON AIR
